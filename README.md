@@ -1,6 +1,6 @@
 ### Hi there, I'm Daniel Serretti! 👋
 
-I am a **Senior Software Developer** with over **8 years of experience** building scalable applications and high-performance backend systems.
+I am a **Senior Software Developer** with over **10 years of experience** building scalable applications and high-performance backend systems.
 
 I specialize in **Full Stack development** with a strong focus on Cloud Architecture. I have a proven track record of delivering robust solutions for digital financial products and martech environments. Currently, I am looking for new challenges in **international remote** settings.
 
